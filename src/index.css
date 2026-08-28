@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-red-950 antialiased;
+}
+
+/* Luxurious Red Silk/Satin Gradient Effect */
+.bg-silk {
+  background-color: #3b0000;
+  background-image: 
+    radial-gradient(at 0% 0%, #7f0000 0px, transparent 50%),
+    radial-gradient(at 80% 20%, #a20000 0px, transparent 40%),
+    radial-gradient(at 40% 70%, #540000 0px, transparent 60%),
+    radial-gradient(at 100% 100%, #290000 0px, transparent 50%),
+    linear-gradient(135deg, #1f0000 0%, #4a0000 40%, #110000 80%);
+  background-size: cover;
+  background-attachment: fixed;
+}
